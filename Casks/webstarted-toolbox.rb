@@ -1,6 +1,6 @@
 cask "webstarted-toolbox" do
-  version "0.331.0"
-  sha256 "2f113efe96a8c5985cba9fc968d78396b700e13c2ca592e32bd71b5952c3c503"
+  version "0.332.0"
+  sha256 "36b4dbb15241c51417e82e3ecbe65cd7173699c3b6deb61c1002e650fca5060d"
 
   url "https://github.com/webstarted/webstarted-toolbox-builds/releases/download/v#{version}/WebstartedToolbox-macos.dmg",
       verified: "github.com/webstarted/webstarted-toolbox-builds/"
